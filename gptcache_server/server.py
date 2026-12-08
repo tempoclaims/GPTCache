@@ -21,8 +21,6 @@ import uvicorn
 from pydantic import BaseModel
 
 
-import utils.transport
-import utils.session
 app = FastAPI()
 
 cache_dir = ""
